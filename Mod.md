@@ -1,4 +1,3 @@
-# Mod
 Mod is an element of the file system that contains all of the mod files.
 ### Types
 The mod loader supports several types of mods:
