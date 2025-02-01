@@ -11,7 +11,7 @@ A manifest is a json file in a mod that describes the mod's metadata, or propert
 
 ### Format
 * `id` unique mod identifier validated with regex `^(?!polytopia$)[a-z_]+$`
-* `version` semantic version in format from `x` to `x.y.z.w`
+* `version` semantic version in format from `x.y` to `x.y.z.w`
 * `authors` list of authors
 * `dependencies` (optional)
   * `id` unique mod identifier of the dependency
