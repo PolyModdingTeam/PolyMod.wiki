@@ -11,8 +11,6 @@ Specifies int enum value of the terrain.
 ```json
 ```
 
-type, idx
-
 ## ResourceData
 ResourceData contains multiple important parameters concerning units stats and values.
 
@@ -30,8 +28,6 @@ Specifies int enum value of the resource.
 Specifies resource terrain requirements to spawn on the tile.
 ```json
 ```
-
-type, idx, resourceTerrainRequirements
 
 ## TaskData
 TaskData contains information about task type, task idx and improvement unlocked by completing a certain task.
@@ -52,16 +48,7 @@ Specifies improvement unlocked by completing the task.
 ```
 
 ## DiplomacyData
-DiplomacyData contains seven parameters which concern diplomacy logic, and is the same for all tribes:
-```
-embassyCost: defines how much costs to build an embassy
-embassyIncome: defines embassy income for both tribes per embassy without a peace deal
-embasyGrowthTime: unused
-embassyMaxLevel: unused
-embassyTechPriceMultiplier: unused
-embassyUpgradeCost: unused
-dividendIncome: unused
-```
+DiplomacyData contains seven parameters which concern diplomacy logic, and is the same for all tribes.
 Stored as json dictionary, with parameters names in strings as dictionary keys and values in float as dictionary values.
 ```json
 "diplomacyData":{
@@ -73,6 +60,42 @@ Stored as json dictionary, with parameters names in strings as dictionary keys a
   "embassyUpgradeCost":20,
   "dividendIncome":2
 }
+```
+
+### DiplomacyData.embassyCost
+Defines how much stars it costs to build an embassy:
+```json
+"embassyCost":5,
+```
+### DiplomacyData.embassyIncome
+Defines embassy income for both tribes per embassy without a peace deal:
+```json
+"embassyCost":5,
+```
+### DiplomacyData.embasyGrowthTime
+Was scrapped during diplomacy development, unused.
+```json
+"embasyGrowthTime":3,
+```
+### DiplomacyData.embassyMaxLevel
+Was scrapped during diplomacy development, unused.
+```json
+"embassyMaxLevel":3,
+```
+### DiplomacyData.embassyTechPriceMultiplier
+Was scrapped during diplomacy development, unused.
+```json
+"embassyTechPriceMultiplier":0.5,
+```
+### DiplomacyData.embassyUpgradeCost
+Was scrapped during diplomacy development, unused.
+```json
+"embassyUpgradeCost":20,
+```
+### DiplomacyData.dividendIncome
+Was scrapped during diplomacy development, unused.
+```json
+"dividendIncome":2
 ```
 
 ## SkinData
