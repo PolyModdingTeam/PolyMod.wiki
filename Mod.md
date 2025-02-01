@@ -129,9 +129,9 @@ Sprites file is a json file which declares advanced settings for how each textur
 GLD patch is a json file in a mod that declares mod's modifications to the game's main logic file, GameLogicData. GLD patch is declared in `patch.json` 
 file.
 
-[**See for more information information**](github.com/PolyModdingTeam/PolyMod/wiki/GLD-patching)
+[**See for more information information**](GLD-patching)
 
 # PolyScript
 PolyScript is a dll file, a compiled dotnet classlib. It gives modder direct intervention in the game's code to modify it.
 
-[**See for more information information**](github.com/PolyModdingTeam/PolyMod/wiki/PolyScripts)
+[**See for more information information**](PolyScripts)
