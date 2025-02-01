@@ -51,7 +51,7 @@ Specifies improvement unlocked by completing the task.
 ```json
 ```
 
-# DiplomacyData
+## DiplomacyData
 DiplomacyData contains seven parameters which concern diplomacy logic, and is the same for all tribes:
 ```
 embassyCost: defines how much costs to build an embassy
