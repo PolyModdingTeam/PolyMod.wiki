@@ -7,4 +7,4 @@ List of contains:
 ## [TechData](TechData)
 ## [UnitData](UnitData)
 ## [ImprovementData](ImprovementData)
-## [Other Datas](Other-Datas)
+## [Minor Datas](Minor-Datas)
