@@ -1,12 +1,12 @@
 Welcome to the PolyMod wiki!
 List of contains:
 ## Introduction
-### [Mod](Mod)
-## [GameLogicData](GameLogicData)
-### [TribeData](TribeData)
-### [TechData](TechData)
-### [UnitData](UnitData)
-### [ImprovementData](ImprovementData)
-### [Minor Datas](Minor-Datas)
-## [GLD patching](GLD-patching)
-## [PolyScripts](PolyScripts)
+### [Mod](1.-Mod)
+## [GameLogicData](2.-GameLogicData)
+### [TribeData](2.1-TribeData)
+### [TechData](2.2-TechData)
+### [UnitData](2.3-UnitData)
+### [ImprovementData](2.4-ImprovementData)
+### [Minor Datas](2.5-Minor-Datas)
+## [GLD patching](3.-GLD-patching)
+## [PolyScripts](4.-PolyScripts)
