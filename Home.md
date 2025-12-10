@@ -1,4 +1,7 @@
 Welcome to the PolyMod wiki!
+
+This version of wiki is for Polytopia 2.13.0.
+
 List of contains:
 ## Introduction
 ### [Mod](1.-Mod)
