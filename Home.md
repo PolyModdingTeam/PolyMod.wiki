@@ -1,10 +1,9 @@
 Welcome to the PolyMod wiki!
 
-## THIS WIKI IS OUTDATED!
-## UP-TO-DATE DOCUMENTATION IS HERE:
-## [PolyMod Documentation](https://polymod.dev/docs/)
+# THIS WIKI IS OUTDATED!
+## UP-TO-DATE DOCUMENTATION IS HERE: [PolyMod Documentation](https://polymod.dev/docs/)
 
-## This outdated version of wiki is for Polytopia 2.13.0.
+This outdated version of wiki is for Polytopia 2.13.0.
 
 List of contains:
 ## Introduction
